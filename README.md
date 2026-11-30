@@ -28,15 +28,31 @@ I'm a Computer Science Engineering student interested in Software Development an
 - Express.js
 - MongoDB
 
+
 ## 📂 My Projects
 
 ### 1. Event Registration Management System
-- Developed using React.js, Node.js, Express.js and MongoDB.
-- A web application for managing event registrations.
+- Developed as a web application.
+- Frontend: React.js
+- Backend: Node.js and Express.js
+- Database: MongoDB
+- Helps manage event registrations.
 
 ### 2. Weather Advisor System
 - Developed using HTML and CSS.
-- A simple web-based weather project.
+- A web-based project related to weather information.
+
+## 👥 Academic Group Projects
+
+### 3. RockShield
+- Developed as a team project.
+- Worked collaboratively with team members.
+- Gained experience in teamwork and project development.
+
+### 4. Games Review
+- Developed as a team project.
+- Focused on game reviews and related information.
+- Improved teamwork and collaborative learning skills.
 
 ## 🎯 My Goals
 
